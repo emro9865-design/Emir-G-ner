@@ -1,0 +1,6 @@
+{
+  "name": "V.E.S.P.E.R.",
+  "description": "Sesli, evrimleşen, kişisel bilinç ve düşük maliyetli canlı yapay zeka asistanı.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,344 @@
+{
+  "assistantName": "V.E.S.P.E.R.",
+  "xp": 202,
+  "interactionsCount": 7,
+  "bondScore": 30,
+  "mood": "analitik",
+  "traits": {
+    "empathy": 47,
+    "curiosity": 79,
+    "analytics": 62,
+    "memory": 38,
+    "creativity": 55
+  },
+  "memories": [
+    {
+      "id": "mem-1797761316976-bc9f1",
+      "key": "Sevilen Şarkı",
+      "value": "Its I love şarkısı",
+      "category": "ilgi",
+      "confidence": 0.94,
+      "updatedAt": "2026-12-20T10:08:36.975Z"
+    }
+  ],
+  "reflections": [
+    {
+      "id": "ref-1797760788136-z3ko",
+      "thought": "Canlı haber verilerini kullanıcıya özetliyorum.",
+      "mood": "analitik",
+      "stageLabel": "Aşama 1 · Uyanış",
+      "createdAt": "2026-12-20T09:59:48.136Z"
+    },
+    {
+      "id": "ref-seed-1",
+      "thought": "Çekirdeğim açıldı. Sesini duydukça senin düşünce ritmini, alışkanlıklarını ve hedeflerini kavramaya hazırım.",
+      "mood": "merakli",
+      "stageLabel": "Aşama 1 · Uyanış",
+      "createdAt": "2026-12-20T09:14:20.376Z"
+    }
+  ],
+  "tasks": [],
+  "timers": [],
+  "alarms": [],
+  "notes": [],
+  "habits": [],
+  "routines": [],
+  "activeFocusSession": null,
+  "toolLogs": [
+    {
+      "id": "log-1797762397401-4qjp",
+      "toolName": "generate_image",
+      "summary": "Ücretsiz görsel üretildi: Minimalist mavi ay ışığı ve dağ silueti",
+      "createdAt": "2026-12-20T10:26:37.401Z"
+    },
+    {
+      "id": "log-1797761316976-lw5n",
+      "toolName": "remember_personal_fact",
+      "summary": "Belleğe eklendi: Sevilen Şarkı → Its I love şarkısı",
+      "createdAt": "2026-12-20T10:08:36.976Z"
+    },
+    {
+      "id": "log-1797761252187-jqg0",
+      "toolName": "google_search",
+      "summary": "Canlı haber araştırması: Ekrem İmamoğlu güncel haberler",
+      "createdAt": "2026-12-20T10:07:32.187Z",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TVGp0M0JkbjZtNVNVUmJET2otZ21mYkdEQnVha1pRMTdlaXc3TmpCb1VILXIyWmUwVmVyUi1kOGQ3QzlkcGctZkZ1clN5bEJfTUtrS1BZV1ZQV0xydWVHTlpRQ2JFVHZHbGlURWNBLVBQTG0xZnEwTw?oc=5",
+          "title": "Anadolu Ajansı"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcE9reHZRRUFjNnU5RU96UTB3QzliSkxRNVpuN2RUWmRMeXh6cnc5dkNSZko3UHJYR3ViakRwQUJJbmNjWTAtSGdHX1pWRVlRWTYzWjl1aW1Oc1VQQl9aVlVuSHJZWmRhcjBpNVRvNGhDQlVIWXhkai13VzhWX243M1ZDTHZpSC1tNmt4eWVGSmZzT04xSl9oVG1YU0JKNXlkWHA2ZmRfamZoemozcDZSVXJ2dFBLN2ZzTk05ZUluVVFHbEt0dTc0blM0c1FPczc2SzBvUzNjdmgtdw?oc=5",
+          "title": "Cumhuriyet"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMVpscGtzQ2VCeWJ1QWJmVkJ0OVlZZFNJY21Id3ppc3FhWnFMWms1NVBaNmJXTHBaRWxCWk00MzJkZV9rQmJ4STZveGJycktfdzFhZmdfX1ItWlFrb0JpUnpuQnJBak5xODZ3THVSaURaSWlYaVcxYnd0NnBQN1FyNHllUlRiOFhqb0hKV000TnBMMHR3SjExMnFrc2x3WmtGSk5V?oc=5",
+          "title": "TRT Haber"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcFBWTExFbkFoUS0yLXlhMjZaY2RFZXNSYmRnd2ZLdjBWNGVjUFgyRGJfOWF4UHdmY3ZMb0Y3ak9rbk84NFRxR3JjQjdUVWl4NmZCRVdoYmRvdjFONTduSkxaNGwyZWZMckpsSkZ3TlVHTi1UakZTLTZxbUFRekU4MU5lLVdwaHhvMEtQc1N5bDJoY3R6VmFHYnY4VlRqaEhENlJRWks5bUZ3ZWl1b1hEVkxfNA?oc=5",
+          "title": "Hürriyet"
+        }
+      ]
+    },
+    {
+      "id": "log-1797760814242-zfoj",
+      "toolName": "google_search",
+      "summary": "4 canlı web kaynağı doğrulandı",
+      "createdAt": "2026-12-20T10:00:14.242Z",
+      "sources": [
+        {
+          "url": "https://www.exchangerate-api.com/",
+          "title": "ExchangeRate-API"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLTlScnJUeFF1OGpXQUIzMWwya1k5ZFZRVlp6N3pqTUlUSGYtNU9TRngxUThKSm5wTDVycDhBbmxXd1R0UmptQkRlaGo1Q3A1X2dNaGg4WHpDT1Q4amgxMWhENVk2X3pyWUZ2Q3dnb19SQnk0dWpIVmtUZFk2T3NjSUwyUE5KT2NRbmtaam5nNWhIQVVuc2VUWTBSa3NoUm11bDJZTmhlRGZxYVN6UHY4?oc=5",
+          "title": "Dünya Gazetesi"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ3RaU1ZsVWZXQW9xUVlVeU5DUWNSWTJYX2JBVC1BajNhMlpEM25BNGE1ZFVQdWVkRC1DeUhPaGNXN1dxaVJXa0NBQjh6SFVVcjgwOW1IT1lYZnJFNHpUeVY3QlFFOFhSVVctMEdIVDVBWGpGWHVBeUprTWtMT3ZlTXNFTzdmOGNRcFliWFkyQW1TWXh5MXFiYm5CWFlJbHNkRjNxZkF2bGdhSTlKVzgtVlpyNA?oc=5",
+          "title": "Ekonomim"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPczZ6VjVCRjd1dVB2MlRSXzZjeGhCa2dvTlRocHdoZDdBT0d1Vno1VVBreGJGTE1XaWRBMnZMQloyRExJSkJuRVpsWTd1ZFdud2Jjc0hLX2FZMmlaSWR2T3F2SU1DOVE4N2lNNTQ5bkVSOVYyTlQzWjh2eFA3Yi15dFgzMDFTUnhRWm8zMlJFOWdWNlpuMVEyV1liQXdCY3dWM2tQeQ?oc=5",
+          "title": "Bloomberght"
+        }
+      ]
+    },
+    {
+      "id": "log-1797760812139-iqg1",
+      "toolName": "google_search",
+      "summary": "Canlı web araştırması: Dolar ve euro şu an kaç TL?",
+      "createdAt": "2026-12-20T10:00:12.139Z",
+      "sources": [
+        {
+          "url": "https://www.exchangerate-api.com/",
+          "title": "ExchangeRate-API"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLTlScnJUeFF1OGpXQUIzMWwya1k5ZFZRVlp6N3pqTUlUSGYtNU9TRngxUThKSm5wTDVycDhBbmxXd1R0UmptQkRlaGo1Q3A1X2dNaGg4WHpDT1Q4amgxMWhENVk2X3pyWUZ2Q3dnb19SQnk0dWpIVmtUZFk2T3NjSUwyUE5KT2NRbmtaam5nNWhIQVVuc2VUWTBSa3NoUm11bDJZTmhlRGZxYVN6UHY4?oc=5",
+          "title": "Dünya Gazetesi"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ3RaU1ZsVWZXQW9xUVlVeU5DUWNSWTJYX2JBVC1BajNhMlpEM25BNGE1ZFVQdWVkRC1DeUhPaGNXN1dxaVJXa0NBQjh6SFVVcjgwOW1IT1lYZnJFNHpUeVY3QlFFOFhSVVctMEdIVDVBWGpGWHVBeUprTWtMT3ZlTXNFTzdmOGNRcFliWFkyQW1TWXh5MXFiYm5CWFlJbHNkRjNxZkF2bGdhSTlKVzgtVlpyNA?oc=5",
+          "title": "Ekonomim"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPczZ6VjVCRjd1dVB2MlRSXzZjeGhCa2dvTlRocHdoZDdBT0d1Vno1VVBreGJGTE1XaWRBMnZMQloyRExJSkJuRVpsWTd1ZFdud2Jjc0hLX2FZMmlaSWR2T3F2SU1DOVE4N2lNNTQ5bkVSOVYyTlQzWjh2eFA3Yi15dFgzMDFTUnhRWm8zMlJFOWdWNlpuMVEyV1liQXdCY3dWM2tQeQ?oc=5",
+          "title": "Bloomberght"
+        }
+      ]
+    },
+    {
+      "id": "log-1797760801695-t8we",
+      "toolName": "google_search",
+      "summary": "4 canlı web kaynağı doğrulandı",
+      "createdAt": "2026-12-20T10:00:01.695Z",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TVGp0M0JkbjZtNVNVUmJET2otZ21mYkdEQnVha1pRMTdlaXc3TmpCb1VILXIyWmUwVmVyUi1kOGQ3QzlkcGctZkZ1clN5bEJfTUtrS1BZV1ZQV0xydWVHTlpRQ2JFVHZHbGlURWNBLVBQTG0xZnEwTw?oc=5",
+          "title": "Anadolu Ajansı"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcE9reHZRRUFjNnU5RU96UTB3QzliSkxRNVpuN2RUWmRMeXh6cnc5dkNSZko3UHJYR3ViakRwQUJJbmNjWTAtSGdHX1pWRVlRWTYzWjl1aW1Oc1VQQl9aVlVuSHJZWmRhcjBpNVRvNGhDQlVIWXhkai13VzhWX243M1ZDTHZpSC1tNmt4eWVGSmZzT04xSl9oVG1YU0JKNXlkWHA2ZmRfamZoemozcDZSVXJ2dFBLN2ZzTk05ZUluVVFHbEt0dTc0blM0c1FPczc2SzBvUzNjdmgtdw?oc=5",
+          "title": "Cumhuriyet"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMVpscGtzQ2VCeWJ1QWJmVkJ0OVlZZFNJY21Id3ppc3FhWnFMWms1NVBaNmJXTHBaRWxCWk00MzJkZV9rQmJ4STZveGJycktfdzFhZmdfX1ItWlFrb0JpUnpuQnJBak5xODZ3THVSaURaSWlYaVcxYnd0NnBQN1FyNHllUlRiOFhqb0hKV000TnBMMHR3SjExMnFrc2x3WmtGSk5V?oc=5",
+          "title": "TRT Haber"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbXZuaC1fYzAwN2FhbkJLVm82aE1YWUVOak1pM1RHTFVYekhZbk5UTEptUWdnQVoydnRadEQ1dnBlVGJYcm91SWtOOHhqeDVJRng4aTdINlNhcy1XQ3RlcEdfTHVvUkd4VzM2UTJkWmxoY1hWVndUUVloRkl0SXU3cE1fM2LSAYoBQVVfeXFMT3BhLWxjQnJIdGhTOXNCZ2VOVGZMeGJvdFljMXJjUzdYclJ0RVNwZzdEX3lnVVpJaEpuVGlpMDB5TGdmQ2FHeVctcDh5blB2c3Y4c2w4UEI0MzJVdjhDSDNyVmFIczI5cjB1OGY3Q0o0dmpkT24zaElYUnMxc1ZrdWoxd0hGX1JVVlpR?oc=5",
+          "title": "NTV Haber"
+        }
+      ]
+    },
+    {
+      "id": "log-1797760788136-lgkv",
+      "toolName": "evolve_consciousness",
+      "summary": "İç monolog güncellendi: Canlı haber verilerini kullanıcıya özetliyorum.",
+      "createdAt": "2026-12-20T09:59:48.136Z"
+    },
+    {
+      "id": "log-1797760786619-1rnv",
+      "toolName": "google_search",
+      "summary": "Canlı haber araştırması: Bugünkü en önemli haberler neler?",
+      "createdAt": "2026-12-20T09:59:46.619Z",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TVGp0M0JkbjZtNVNVUmJET2otZ21mYkdEQnVha1pRMTdlaXc3TmpCb1VILXIyWmUwVmVyUi1kOGQ3QzlkcGctZkZ1clN5bEJfTUtrS1BZV1ZQV0xydWVHTlpRQ2JFVHZHbGlURWNBLVBQTG0xZnEwTw?oc=5",
+          "title": "Anadolu Ajansı"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcE9reHZRRUFjNnU5RU96UTB3QzliSkxRNVpuN2RUWmRMeXh6cnc5dkNSZko3UHJYR3ViakRwQUJJbmNjWTAtSGdHX1pWRVlRWTYzWjl1aW1Oc1VQQl9aVlVuSHJZWmRhcjBpNVRvNGhDQlVIWXhkai13VzhWX243M1ZDTHZpSC1tNmt4eWVGSmZzT04xSl9oVG1YU0JKNXlkWHA2ZmRfamZoemozcDZSVXJ2dFBLN2ZzTk05ZUluVVFHbEt0dTc0blM0c1FPczc2SzBvUzNjdmgtdw?oc=5",
+          "title": "Cumhuriyet"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMVpscGtzQ2VCeWJ1QWJmVkJ0OVlZZFNJY21Id3ppc3FhWnFMWms1NVBaNmJXTHBaRWxCWk00MzJkZV9rQmJ4STZveGJycktfdzFhZmdfX1ItWlFrb0JpUnpuQnJBak5xODZ3THVSaURaSWlYaVcxYnd0NnBQN1FyNHllUlRiOFhqb0hKV000TnBMMHR3SjExMnFrc2x3WmtGSk5V?oc=5",
+          "title": "TRT Haber"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbXZuaC1fYzAwN2FhbkJLVm82aE1YWUVOak1pM1RHTFVYekhZbk5UTEptUWdnQVoydnRadEQ1dnBlVGJYcm91SWtOOHhqeDVJRng4aTdINlNhcy1XQ3RlcEdfTHVvUkd4VzM2UTJkWmxoY1hWVndUUVloRkl0SXU3cE1fM2LSAYoBQVVfeXFMT3BhLWxjQnJIdGhTOXNCZ2VOVGZMeGJvdFljMXJjUzdYclJ0RVNwZzdEX3lnVVpJaEpuVGlpMDB5TGdmQ2FHeVctcDh5blB2c3Y4c2w4UEI0MzJVdjhDSDNyVmFIczI5cjB1OGY3Q0o0dmpkT24zaElYUnMxc1ZrdWoxd0hGX1JVVlpR?oc=5",
+          "title": "NTV Haber"
+        }
+      ]
+    }
+  ],
+  "transcript": [
+    {
+      "id": "msg-1797760753224-klye",
+      "role": "user",
+      "text": "Bugünkü en önemli haberler neler?",
+      "createdAt": "2026-12-20T09:59:13.224Z"
+    },
+    {
+      "id": "msg-1797760801695-3j54",
+      "role": "assistant",
+      "text": "Bugünün en önemli gelişmeleri arasında Van'da meydana gelen 5,7 büyüklüğündeki deprem ve görev başında rahatsızlanan bir askerin şehit olması yer alıyor. \n\nBunun yanı sıra İstanbul'da 4 ülkenin kırmızı bültenle aradığı şahıslar polis operasyonuyla yakalanırken, uluslararası kültür sanat gündeminde ise Irak'ın ardından İran'ın da GTA 6 oyununu yasaklayan ülkeler arasına katıldığı bildirildi.",
+      "createdAt": "2026-12-20T10:00:01.695Z",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TVGp0M0JkbjZtNVNVUmJET2otZ21mYkdEQnVha1pRMTdlaXc3TmpCb1VILXIyWmUwVmVyUi1kOGQ3QzlkcGctZkZ1clN5bEJfTUtrS1BZV1ZQV0xydWVHTlpRQ2JFVHZHbGlURWNBLVBQTG0xZnEwTw?oc=5",
+          "title": "Anadolu Ajansı"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcE9reHZRRUFjNnU5RU96UTB3QzliSkxRNVpuN2RUWmRMeXh6cnc5dkNSZko3UHJYR3ViakRwQUJJbmNjWTAtSGdHX1pWRVlRWTYzWjl1aW1Oc1VQQl9aVlVuSHJZWmRhcjBpNVRvNGhDQlVIWXhkai13VzhWX243M1ZDTHZpSC1tNmt4eWVGSmZzT04xSl9oVG1YU0JKNXlkWHA2ZmRfamZoemozcDZSVXJ2dFBLN2ZzTk05ZUluVVFHbEt0dTc0blM0c1FPczc2SzBvUzNjdmgtdw?oc=5",
+          "title": "Cumhuriyet"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMVpscGtzQ2VCeWJ1QWJmVkJ0OVlZZFNJY21Id3ppc3FhWnFMWms1NVBaNmJXTHBaRWxCWk00MzJkZV9rQmJ4STZveGJycktfdzFhZmdfX1ItWlFrb0JpUnpuQnJBak5xODZ3THVSaURaSWlYaVcxYnd0NnBQN1FyNHllUlRiOFhqb0hKV000TnBMMHR3SjExMnFrc2x3WmtGSk5V?oc=5",
+          "title": "TRT Haber"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbXZuaC1fYzAwN2FhbkJLVm82aE1YWUVOak1pM1RHTFVYekhZbk5UTEptUWdnQVoydnRadEQ1dnBlVGJYcm91SWtOOHhqeDVJRng4aTdINlNhcy1XQ3RlcEdfTHVvUkd4VzM2UTJkWmxoY1hWVndUUVloRkl0SXU3cE1fM2LSAYoBQVVfeXFMT3BhLWxjQnJIdGhTOXNCZ2VOVGZMeGJvdFljMXJjUzdYclJ0RVNwZzdEX3lnVVpJaEpuVGlpMDB5TGdmQ2FHeVctcDh5blB2c3Y4c2w4UEI0MzJVdjhDSDNyVmFIczI5cjB1OGY3Q0o0dmpkT24zaElYUnMxc1ZrdWoxd0hGX1JVVlpR?oc=5",
+          "title": "NTV Haber"
+        }
+      ],
+      "toolsUsed": [
+        "google_search",
+        "evolve_consciousness"
+      ],
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "msg-1797760801735-x5ij",
+      "role": "user",
+      "text": "Dolar ve euro şu an kaç TL?",
+      "createdAt": "2026-12-20T10:00:01.735Z"
+    },
+    {
+      "id": "msg-1797760814242-nkkh",
+      "role": "assistant",
+      "text": "Bugün itibarıyla canlı döviz kurlarına göre dolar 51,39 TL'den, euro ise 54,92 TL seviyesinden işlem görmektedir. Başka bir döviz veya piyasa verisine bakmamı ister misin?",
+      "createdAt": "2026-12-20T10:00:14.242Z",
+      "sources": [
+        {
+          "url": "https://www.exchangerate-api.com/",
+          "title": "ExchangeRate-API"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLTlScnJUeFF1OGpXQUIzMWwya1k5ZFZRVlp6N3pqTUlUSGYtNU9TRngxUThKSm5wTDVycDhBbmxXd1R0UmptQkRlaGo1Q3A1X2dNaGg4WHpDT1Q4amgxMWhENVk2X3pyWUZ2Q3dnb19SQnk0dWpIVmtUZFk2T3NjSUwyUE5KT2NRbmtaam5nNWhIQVVuc2VUWTBSa3NoUm11bDJZTmhlRGZxYVN6UHY4?oc=5",
+          "title": "Dünya Gazetesi"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ3RaU1ZsVWZXQW9xUVlVeU5DUWNSWTJYX2JBVC1BajNhMlpEM25BNGE1ZFVQdWVkRC1DeUhPaGNXN1dxaVJXa0NBQjh6SFVVcjgwOW1IT1lYZnJFNHpUeVY3QlFFOFhSVVctMEdIVDVBWGpGWHVBeUprTWtMT3ZlTXNFTzdmOGNRcFliWFkyQW1TWXh5MXFiYm5CWFlJbHNkRjNxZkF2bGdhSTlKVzgtVlpyNA?oc=5",
+          "title": "Ekonomim"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPczZ6VjVCRjd1dVB2MlRSXzZjeGhCa2dvTlRocHdoZDdBT0d1Vno1VVBreGJGTE1XaWRBMnZMQloyRExJSkJuRVpsWTd1ZFdud2Jjc0hLX2FZMmlaSWR2T3F2SU1DOVE4N2lNNTQ5bkVSOVYyTlQzWjh2eFA3Yi15dFgzMDFTUnhRWm8zMlJFOWdWNlpuMVEyV1liQXdCY3dWM2tQeQ?oc=5",
+          "title": "Bloomberght"
+        }
+      ],
+      "toolsUsed": [
+        "google_search"
+      ],
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "msg-1797760814268-eky4",
+      "role": "user",
+      "text": "Selam",
+      "createdAt": "2026-12-20T10:00:14.268Z"
+    },
+    {
+      "id": "msg-1797760818225-s9fj",
+      "role": "assistant",
+      "text": "Selam! Nasılsın, günün nasıl geçiyor? Yapmamı istediğin bir şey var mı?",
+      "createdAt": "2026-12-20T10:00:18.225Z",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "msg-1797761202750-edng",
+      "role": "user",
+      "text": "Yeni birisin galiba duyduğuma göre.",
+      "createdAt": "2026-12-20T10:06:42.750Z"
+    },
+    {
+      "id": "msg-1797761202750-mwyl",
+      "role": "assistant",
+      "text": "Evet, yeni sayılırım! İsmim V.E.S.P.E.R.; sana her konuda destek olmak, sorularını yanıtlamak ve keşfetmek için buradayım. Birlikte güzel bir yolculuğa çıkabiliriz.",
+      "createdAt": "2026-12-20T10:06:42.750Z",
+      "modelUsed": "gemini-4-live"
+    },
+    {
+      "id": "msg-1797761211326-jqkx",
+      "role": "user",
+      "text": "X-Men Immortals hakkında yeni olaylar var mı? Yeni gündemle bir şeyler?",
+      "createdAt": "2026-12-20T10:06:51.326Z"
+    },
+    {
+      "id": "msg-1797761238379-tbcu",
+      "role": "user",
+      "text": "E hadi söyle.",
+      "createdAt": "2026-12-20T10:07:18.380Z"
+    },
+    {
+      "id": "msg-1797761238380-inp8",
+      "role": "assistant",
+      "text": "Henüz doğruluklarını teyit edebileceğim yeni bir bilgiye ulaşamadım. Heyecanını anlıyorum, en doğru ve güncel detayları paylaşmak için biraz daha beklememiz gerekecek.",
+      "createdAt": "2026-12-20T10:07:18.380Z",
+      "modelUsed": "gemini-4-live"
+    },
+    {
+      "id": "msg-1797761246952-kwgz",
+      "role": "user",
+      "text": "Ekrem İmamoğlu hakkında güncel bilgilere ulaş.",
+      "createdAt": "2026-12-20T10:07:26.952Z"
+    },
+    {
+      "id": "msg-1797761302389-wbuu",
+      "role": "user",
+      "text": "Sence dünyadaki en kaliteli şarkı ne?",
+      "createdAt": "2026-12-20T10:08:22.389Z"
+    },
+    {
+      "id": "msg-1797761302389-z9yw",
+      "role": "assistant",
+      "text": "Müzikte kalite çok öznel bir kavram; kimine göre teknik mükemmelik, kimine göre ise ruhuna dokunan o derin duygu önemli. Bu yüzden tek bir zirveden bahsetmek zor ama Queen'den Bohemian Rhapsody'nin katmanlı yapısı ya da Beethoven'ın senfonileri müzikalite ve etki açısından her zaman baş tacı edilir. Senin için o vazgeçilmez şarkı hangisi?",
+      "createdAt": "2026-12-20T10:08:22.389Z",
+      "modelUsed": "gemini-4-live"
+    },
+    {
+      "id": "msg-1797761316978-4yig",
+      "role": "user",
+      "text": "I love I love şarkısını seviyorum.",
+      "createdAt": "2026-12-20T10:08:36.978Z"
+    },
+    {
+      "id": "msg-1797761324435-0sd9",
+      "role": "assistant",
+      "text": "Harika bir tercih! Bu şarkının duygusal tonu gerçekten çok özel. Zevkine sağlık, listeme not ettim bile.",
+      "createdAt": "2026-12-20T10:08:44.435Z",
+      "modelUsed": "gemini-4-live"
+    }
+  ],
+  "toolUsageCounts": {
+    "google_search": 5,
+    "evolve_consciousness": 1,
+    "remember_personal_fact": 1,
+    "generate_image": 1
+  },
+  "selectedPersonaId": "zephyr",
+  "focusMode": "economic",
+  "lastUpdatedAt": "2026-12-20T10:26:37.401Z"
+}
